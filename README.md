@@ -32,7 +32,7 @@ EventCode=4625
 | stats count by Account_Name 
 | where count > 3
 
-## 📊 Dashboard Features
+📊 Dashboard Features
 Successful login monitoring
 Failed login tracking
 Security event distribution
@@ -40,11 +40,11 @@ User-based failed login analysis
 Authentication activity timeline
 
 
-## 🔍 Key Findings
+🔍 Key Findings
 Multiple failed login attempts detected for specific user accounts
 Successful and failed authentication events were analyzed
 Suspicious login patterns identified using threshold-based detection
 
 
-## 📌 Conclusion
+📌 Conclusion
 This project demonstrates a SOC environment using Splunk SIEM for log analysis and threat detection. It simulates real-world security monitoring by identifying brute-force login attempts.
